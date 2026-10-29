@@ -40,7 +40,7 @@ body {
 	background-attachment: fixed;
 	width: auto;
 	min-height: 100vh;
-	background-image: url(/images/code-background.png);
+	background-image: url(/images/code-background.webp);
 	overflow-x: hidden;
 }
 

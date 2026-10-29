@@ -7,37 +7,37 @@ import { useIsDesktop } from '../hooks/useIsDesktop.ts';
 const folders = [
   {
     href: 'https://drive.google.com/drive/folders/18nn8CXZPUMXxE5nWr9930r6BYqNYgvht?usp=sharing',
-    icon: '/images/retro/xp-icons/folder-closed.ico',
+    icon: '/images/retro/xp-icons/folder-closed.webp',
     label: 'Styrelse- sammanträden',
   },
   {
     href: 'https://drive.google.com/drive/folders/1-cmVgLf14crox7Jitd8yGbUqtaiL9IC4?usp=sharing',
-    icon: '/images/retro/xp-icons/folder-closed.ico',
+    icon: '/images/retro/xp-icons/folder-closed.webp',
     label: 'Stormöten',
   },
   {
     href: 'https://drive.google.com/drive/folders/1u_CjUKSgANE8ZdxMW_SGv2Og3Hlv2m8C?usp=sharing',
-    icon: '/images/retro/xp-icons/file.ico',
+    icon: '/images/retro/xp-icons/file.webp',
     label: 'Stadgar',
   },
   {
     href: 'https://drive.google.com/drive/folders/1QoDMtBfuEvcVum74LFe59QzdkXYjRi_n?usp=sharing',
-    icon: '/images/retro/xp-icons/file.ico',
+    icon: '/images/retro/xp-icons/file.webp',
     label: 'Reglemente',
   },
   {
     href: 'https://drive.google.com/drive/folders/1D-7AAxa5SShZ9lf0nW7WN6yVvMkwNmiq?usp=sharing',
-    icon: '/images/retro/xp-icons/folder-closed.ico',
+    icon: '/images/retro/xp-icons/folder-closed.webp',
     label: 'Verksamhets- berättelser',
   },
   {
     href: 'https://drive.google.com/drive/folders/1seENi5IkYojOc9z5U_A4ocRklgCgvbzr?usp=sharing',
-    icon: '/images/retro/xp-icons/folder-closed.ico',
+    icon: '/images/retro/xp-icons/folder-closed.webp',
     label: 'Arkiv',
   },
   {
     href: 'https://drive.google.com/drive/folders/0B9hIrqCGZj9zb1R6d2NNeFd0Mnc?resourcekey=0-eDOSiVA4_C86Rcp4E_Gcxg&usp=sharing',
-    icon: '/images/retro/xp-icons/folder-closed.ico',
+    icon: '/images/retro/xp-icons/folder-closed.webp',
     label: 'Pluggmaterial',
   },
 ];
@@ -95,14 +95,14 @@ export function Documents() {
               <Terminal screenRef={screenRef} />
 
               <div id="computer-footer">
-                <img src="/images/retro/windows-xp-icon.png" alt="Logga för Windows XP" />
+                <img src="/images/retro/windows-xp-icon.webp" alt="Logga för Windows XP" />
               </div>
             </div>
             <div id="post-it">
               <p>Lösen: password123</p>
             </div>
           </div>
-          <img id="keyboard" src="/images/retro/keyboard.png" alt="Tangentbord" />
+          <img loading="lazy" id="keyboard" src="/images/retro/keyboard.webp" alt="Tangentbord" />
         </div>
         ) : (
           <div className={styles['document-cards']}>

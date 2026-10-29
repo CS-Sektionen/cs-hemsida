@@ -46,7 +46,7 @@
 	width: 100%;
 	height: 100%;
 	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-	background-image: radial-gradient(rgba(120, 120, 120, 0.05), black 180%), url(/images/retro/windows-xp.jpg);
+	background-image: radial-gradient(rgba(120, 120, 120, 0.05), black 180%), url(/images/retro/windows-xp.webp);
 	background-repeat: no-repeat;
 	background-size: cover;
 	text-shadow: 0 0 5px #C8C8C8;

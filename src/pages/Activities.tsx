@@ -35,11 +35,11 @@ export function Activities() {
                 Och såklart så finns CS-sektionen där och säljer våra egna märken, så kom förbi och köp ett märke eller två!
               </p>
             </div>
-            <img src="/images/events/badge-tuesday.jpg" alt="Märkesförsäljning på tisdagar" />
+            <img src="/images/events/badge-tuesday.webp" alt="Märkesförsäljning på tisdagar" />
           </Reveal>
 
           <Reveal className={`info-card-container ${styles['info-card-container']}`}>
-            <img src="/images/events/overalls-inauguration.jpg" alt="Studenter som inviger sina ovvar" />
+            <img loading="lazy" src="/images/events/overalls-inauguration.webp" alt="Studenter som inviger sina ovvar" />
             <div className="info-text">
               <h2>Ovveinvigningen</h2>
               <p>
@@ -59,11 +59,11 @@ export function Activities() {
                 Se till att hålla koll på våra sociala medier och vår kalender för att inte missa när anmälan öppnar!
               </p>
             </div>
-            <img src="/images/events/are-ski-week.jpg" alt="Åre skidbacke" />
+            <img loading="lazy" src="/images/events/are-ski-week.webp" alt="Åre skidbacke" />
           </Reveal>
 
           <Reveal className={`info-card-container ${styles['info-card-container']}`}>
-            <img src="/images/student-life/overalls.jpg" alt="GIB ordnar fika och häng" />
+            <img loading="lazy" src="/images/student-life/overalls.webp" alt="GIB ordnar fika och häng" />
             <div className="info-text">
               <h2>Syjuntor med fika</h2>
               <p>
@@ -81,11 +81,11 @@ export function Activities() {
                   Det finns olika turneringar och aktiviteter, samt bjuds det på stora mängder med snacks och dryck. 
                 </p>
               </div>
-              <img src="/images/events/lan-1.png" alt="Deltagare som LAN:ar" />
+              <img loading="lazy" src="/images/events/lan-1.webp" alt="Deltagare som LAN:ar" />
             </Reveal>
 
             <Reveal className={`info-card-container ${styles['info-card-container']}`}>
-              <img src="/images/events/lan-2.png" alt="Mario Kart-turnering under LAN-event" />
+              <img loading="lazy" src="/images/events/lan-2.webp" alt="Mario Kart-turnering under LAN-event" />
               <div className="info-text">
                 <p>
                   Du behöver inte vara en hardcore gamer för att delta på LAN-helgerna, utan alla är välkomna oavsett erfarenhet. 
@@ -104,7 +104,7 @@ export function Activities() {
                 Under PUB:arna kan du träffa andra studenter, ta en öl eller en läsk och bara ha kul.
               </p>
             </div>
-            <img src="/images/events/pub.webp" alt="Studenter köar till maten på en PUB" />
+            <img loading="lazy" src="/images/events/pub.webp" alt="Studenter köar till maten på en PUB" />
           </Reveal>
         </div>
       </main>

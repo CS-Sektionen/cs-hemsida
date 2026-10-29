@@ -20,7 +20,7 @@ export function MemberCard({ image, imageAlt, name, email, role, description, co
       <div className={`program-card ${styles['program-card']} ${styles.compact}`}>
         <div className={styles['image-caption']}>
           <h4 className={`${styles['board-h4']} ${styles['compact-role']}`}>{role}</h4>
-          <img src={image} alt={imageAlt} />
+          <img loading="lazy" src={image} alt={imageAlt} />
           <h3 className={styles['board-h3']}>{name}</h3>
           {email && (
             <a className={styles['board-mail']} href={`mailto:${email}`}>
@@ -35,7 +35,7 @@ export function MemberCard({ image, imageAlt, name, email, role, description, co
   return (
     <div className={`program-card ${styles['program-card']}`}>
       <div className={styles['image-caption']}>
-        <img src={image} alt={imageAlt} />
+        <img loading="lazy" src={image} alt={imageAlt} />
         <h3 className={styles['board-h3']}>{name}</h3>
         {email && (
           <a className={styles['board-mail']} href={`mailto:${email}`}>

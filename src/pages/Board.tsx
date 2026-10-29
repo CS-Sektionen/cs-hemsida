@@ -32,7 +32,7 @@ const categories: Category[] = [
     title: 'Presidiet',
     members: [
       {
-        image: '/images/board/2026-27/ture.jpg',
+        image: '/images/board/2026-27/ture.webp',
         imageAlt: 'Ordförande',
         name: 'Ture Åström Säfsten',
         email: 'ordf@cssektionen.se',
@@ -53,7 +53,7 @@ const categories: Category[] = [
         ),
       },
       {
-        image: '/images/board/2026-27/cedric.jpg',
+        image: '/images/board/2026-27/cedric.webp',
         imageAlt: 'Kassör',
         name: 'Cedric Strand',
         email: 'ekonomi@cssektionen.se',
@@ -76,7 +76,7 @@ const categories: Category[] = [
     title: 'Presidiestöd',
     members: [
       {
-        image: '/images/board/2026-27/lukas-w.jpg',
+        image: '/images/board/2026-27/lukas-w.webp',
         imageAlt: 'Vice ordförande',
         name: 'Lukas Walther',
         email: 'vice@cssektionen.se',
@@ -93,7 +93,7 @@ const categories: Category[] = [
         ),
       },
       {
-        image: '/images/board/2026-27/kevin.jpg',
+        image: '/images/board/2026-27/kevin.webp',
         imageAlt: 'Sekreterare',
         name: 'Kevin Molin',
         email: 'sekreterare@cssektionen.se',
@@ -112,7 +112,7 @@ const categories: Category[] = [
     title: 'Utskott',
     members: [
       {
-        image: '/images/placeholder.jpg',
+        image: '/images/placeholder.webp',
         imageAlt: 'Arbetsmarknadsutskottet',
         name: 'Vakant',
         email: 'arbetsmarknad@cssektionen.se',
@@ -127,7 +127,7 @@ const categories: Category[] = [
         ),
       },
       {
-        image: '/images/board/2026-27/manar.jpg',
+        image: '/images/board/2026-27/manar.webp',
         imageAlt: 'Kommunikationsutskottet',
         name: 'Manar Al-Latifi',
         email: 'kommunikation@cssektionen.se',
@@ -141,7 +141,7 @@ const categories: Category[] = [
         ),
       },
       {
-        image: '/images/board/2026-27/elias.jpg',
+        image: '/images/board/2026-27/elias.webp',
         imageAlt: 'Studiesociala utskottet',
         name: 'Elias Svensson',
         email: 'studiesocial@cssektionen.se',
@@ -159,7 +159,7 @@ const categories: Category[] = [
         ),
       },
       {
-        image: '/images/board/2026-27/ellinor.jpg',
+        image: '/images/board/2026-27/ellinor.webp',
         imageAlt: 'Utbildningsbevakningsutskottet',
         name: 'Ellinor Rosenberg',
         email: 'utbildning@cssektionen.se',
@@ -182,21 +182,21 @@ const categories: Category[] = [
     compact: true,
     members: [
       {
-        image: '/images/board/2026-27/hannes.jpg',
+        image: '/images/board/2026-27/hannes.webp',
         imageAlt: 'C-ego',
         name: 'Hannes Svonni',
         email: 'cego@cssektionen.se',
         role: 'C-ego',
       },
       {
-        image: '/images/placeholder.jpg',
+        image: '/images/placeholder.webp',
         imageAlt: 'DV-ego',
         name: 'Hannes Nilsson',
         email: 'dvego@cssektionen.se',
         role: 'DV-ego',
       },
       {
-        image: '/images/board/2026-27/lukas.jpg',
+        image: '/images/board/2026-27/lukas.webp',
         imageAlt: 'ID-ego',
         name: 'Lukas Melin',
         email: 'idego@cssektionen.se',
