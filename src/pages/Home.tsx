@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
+import type { CSSProperties } from 'react';
 import styles from './Home.module.css';
 import { Carousel } from '../components/Carousel';
 import { Reveal } from '../components/Reveal';
-import { useIntroAnimation } from '../hooks/useIntroAnimation';
 import { scrollToId } from '../hooks/useScrollToId';
 
-export function Home() {
-  useIntroAnimation();
+const TITLE = 'CS-SEKTIONEN';
 
+export function Home() {
   return (
     <>
       <title>CS-sektionen vid Umeå universitet</title>
@@ -16,7 +16,13 @@ export function Home() {
         <div className={`heading-content ${styles['heading-content']}`}>
           <section className={`heading-card ${styles['heading-card']}`}>
             <div className={`card-headers ${styles['card-headers']}`}>
-              <h1>CS-SEKTIONEN</h1>
+              <h1 aria-label={TITLE}>
+                {[...TITLE].map((letter, index) => (
+                  <span key={index} aria-hidden="true" style={{ '--letter-index': index } as CSSProperties}>
+                    {letter}
+                  </span>
+                ))}
+              </h1>
               <h2>vid Umeå Universitet</h2>
             </div>
             <div className={`card-content ${styles['card-content']}`}>
