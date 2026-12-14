@@ -189,7 +189,7 @@ const categories: Category[] = [
         role: 'C-ego',
       },
       {
-        image: '/images/placeholder.webp',
+        image: '/images/board/2026-27/hannes-n.webp',
         imageAlt: 'DV-ego',
         name: 'Hannes Nilsson',
         email: 'dvego@cssektionen.se',
