@@ -5,7 +5,7 @@ import { Reveal } from '../components/Reveal';
 
 const subgroups = [
   {
-    image: '/images/logos/lan-by-cs-logo.png',
+    image: '/images/logos/lan-by-cs-logo.webp',
     imageAlt: 'Logga för LANbyCS',
     title: 'LANbyCS',
     description: (
@@ -23,7 +23,7 @@ const subgroups = [
     ),
   },
   {
-    image: '/images/logos/join-computer-science.jpg',
+    image: '/images/logos/join-computer-science.webp',
     imageAlt: 'Logga för DiCS',
     title: 'DiCS (Dataintresserade i CS)',
     description: (
@@ -36,7 +36,7 @@ const subgroups = [
     ),
   },
   {
-    image: '/images/logos/macs-logo.png',
+    image: '/images/logos/macs-logo.webp',
     imageAlt: 'Logga för märkesgruppen',
     title: 'MaCS (Märken av CS)',
     description: (
@@ -48,7 +48,7 @@ const subgroups = [
     ),
   },
   {
-    image: '/images/logos/gib-logo.png',
+    image: '/images/logos/gib-logo.webp',
     imageAlt: 'Logga för GIB',
     title: 'Gäris & Ickebinäris (GIB)',
     description: (
@@ -62,7 +62,7 @@ const subgroups = [
 
 const projectLeads = [
   {
-    image: '/images/board/undated/vice-chair.jpg',
+    image: '/images/board/undated/vice-chair.webp',
     imageAlt: 'Projektledare för LANbyCS',
     name: 'Lukas Walther',
     email: 'lanbycs@gmail.com',
@@ -79,7 +79,7 @@ const projectLeads = [
     ),
   },
   {
-    image: '/images/people/alvar-dics.jpg',
+    image: '/images/people/alvar-dics.webp',
     imageAlt: 'Projektledare för DiCS',
     name: 'Alvar Sjögren',
     email: 'dics@cssektionen.se',
@@ -99,7 +99,7 @@ const projectLeads = [
     ),
   },
   {
-    image: '/images/people/emie.jpg',
+    image: '/images/people/emie.webp',
     imageAlt: 'Ansvarig för MaCS',
     name: 'Emelie Lindahl',
     email: 'emielindahl@gmail.com',
@@ -112,7 +112,7 @@ const projectLeads = [
     ),
   },
   {
-    image: '/images/placeholder.jpg',
+    image: '/images/placeholder.webp',
     imageAlt: 'Ordförande för GIB',
     name: 'Vakant',
     email: 'gibdata2@gmail.com',
@@ -153,7 +153,7 @@ export function Subgroups() {
         <div className={styles['existing-subgroups']}>
           {subgroups.map((group) => (
             <Reveal key={group.title} className={styles.subgroup}>
-              <img src={group.image} alt={group.imageAlt} />
+              <img loading="lazy" src={group.image} alt={group.imageAlt} />
               <div className={styles['subgroup-text']}>
                 <h2>{group.title}</h2>
                 <p>{group.description}</p>

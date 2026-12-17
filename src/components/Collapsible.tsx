@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import styles from './Collapsible.module.css';
 
@@ -10,8 +10,21 @@ interface CollapsibleProps {
 
 export function Collapsible({ title, children, image }: CollapsibleProps) {
   const [open, setOpen] = useState(false);
+  const [hasBeenOpened, setHasBeenOpened] = useState(false);
   const [checked, setChecked] = useState(false);
+  const [contentHeight, setContentHeight] = useState(0);
   const contentRef = useRef<HTMLDivElement | null>(null);
+
+  // Bilden laddas först när raden öppnas, så höjden mäts om när den har laddat
+  useLayoutEffect(() => {
+    const content = contentRef.current;
+    if (!open || !content) return;
+    const measure = () => setContentHeight(content.scrollHeight);
+    measure();
+    const observer = new ResizeObserver(measure);
+    for (const child of Array.from(content.children)) observer.observe(child);
+    return () => observer.disconnect();
+  }, [open]);
 
   return (
     <div className={styles['collapsible-item']}>
@@ -21,7 +34,10 @@ export function Collapsible({ title, children, image }: CollapsibleProps) {
             type="button"
             className={styles['collapsible-trigger']}
             aria-expanded={open}
-            onClick={() => setOpen((o) => !o)}
+            onClick={() => {
+              setOpen((o) => !o);
+              setHasBeenOpened(true);
+            }}
           >
             <img src="/images/icons/chevron-down.svg" alt="" />
             {title}
@@ -56,12 +72,12 @@ export function Collapsible({ title, children, image }: CollapsibleProps) {
         className={styles['collapsible-content']}
         ref={contentRef}
         style={{
-          maxHeight: open && contentRef.current ? contentRef.current.scrollHeight + 32 : undefined,
+          maxHeight: open ? contentHeight : undefined,
           paddingBottom: open ? 32 : undefined,
         }}
       >
         {children}
-        {image}
+        {hasBeenOpened && image}
       </div>
     </div>
   );

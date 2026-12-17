@@ -24,3 +24,11 @@ DirectorySlash Off
     Header set Cache-Control "public, max-age=31536000, immutable"
   </If>
 </IfModule>
+
+# Images keep their names when replaced, so cache them for a week instead
+# of forever. A changed image reaches every visitor within that week.
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} =~ m#^/images/#">
+    Header set Cache-Control "public, max-age=604800"
+  </If>
+</IfModule>

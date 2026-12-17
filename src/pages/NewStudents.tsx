@@ -14,7 +14,7 @@ const items = [
         </a>
       </p>
     ),
-    image: <img src="/images/student-life/accept-admission.webp" alt="Student som kollar på en mobil" />,
+    image: <img loading="lazy" src="/images/student-life/accept-admission.webp" alt="Student som kollar på en mobil" />,
   },
   {
     title: 'Boende',
@@ -26,7 +26,7 @@ const items = [
         runt med folk i din klass om de har något annat tips.
       </p>
     ),
-    image: <img src="/images/campus/student-housing.jpg" alt="Studentbostäder" />,
+    image: <img loading="lazy" src="/images/campus/student-housing.webp" alt="Studentbostäder" />,
   },
   {
     title: 'Kåren',
@@ -45,7 +45,7 @@ const items = [
         </div>
       </>
     ),
-    image: <img src="/images/campus/ntk.jpg" alt="Kåren vid campusdammen" />,
+    image: <img loading="lazy" src="/images/campus/ntk.webp" alt="Kåren vid campusdammen" />,
   },
   {
     title: 'Mottagningen',
@@ -58,7 +58,7 @@ const items = [
         i någon mån!
       </p>
     ),
-    image: <img src="/images/events/orientation.jpg" alt="N0llor under mottagningen" />,
+    image: <img loading="lazy" src="/images/events/orientation.webp" alt="N0llor under mottagningen" />,
   },
   {
     title: 'Hitta på campus',
@@ -70,7 +70,7 @@ const items = [
         specifika salar.
       </p>
     ),
-    image: <img src="/images/campus/university-aerial.jpg" alt="Flygbild över Umeå universitet" />,
+    image: <img loading="lazy" src="/images/campus/university-aerial.webp" alt="Flygbild över Umeå universitet" />,
   },
   {
     title: 'Transport',
@@ -82,7 +82,7 @@ const items = [
         ett billigt och enkelt sätt när det inte är för mycket snö.
       </p>
     ),
-    image: <img src="/images/campus/lindellhallen-bikes.jpg" alt="Cyklar vid Lindellhallen" />,
+    image: <img loading="lazy" src="/images/campus/lindellhallen-bikes.webp" alt="Cyklar vid Lindellhallen" />,
   },
   {
     title: 'Kurslitteratur',
@@ -94,7 +94,7 @@ const items = [
         men även om de har anteckningar eller sammanfattningsdokument att dela med sig av.
       </p>
     ),
-    image: <img src="/images/student-life/textbooks.jpg" alt="Bokhyllor" />,
+    image: <img loading="lazy" src="/images/student-life/textbooks.webp" alt="Bokhyllor" />,
   },
   {
     title: 'Mat och lunchtips',
@@ -106,7 +106,7 @@ const items = [
         de mer prisvärda studentcaféerna!
       </p>
     ),
-    image: <img src="/images/campus/mitum.png" alt="Kårfiket Mitum" />,
+    image: <img loading="lazy" src="/images/campus/mitum.webp" alt="Kårfiket Mitum" />,
   },
   {
     title: 'Origo',
@@ -117,7 +117,7 @@ const items = [
         Det är öppet mycket under mottagningen, och annars är det öppet för pub på tisdagar samt nattklubb fredagar och lördagar. Origo drivs av studenter för studenter.
       </p>
     ),
-    image: <img className={styles['origo-image']} src="/images/campus/origo-entrance-queue.webp" alt="Kö utanför kårhuset Origo" />,
+    image: <img loading="lazy" className={styles['origo-image']} src="/images/campus/origo-entrance-queue.webp" alt="Kö utanför kårhuset Origo" />,
   },
   {
     title: 'IKSU',
@@ -128,7 +128,7 @@ const items = [
         medlemskap samt ytterligare rabatt om du är kårmedlem.
       </p>
     ),
-    image: <img src="/images/campus/iksu-sport.jpg" alt="IKSU" />,
+    image: <img loading="lazy" src="/images/campus/iksu-sport.webp" alt="IKSU" />,
   },
   {
     title: 'Sittning',
@@ -139,7 +139,7 @@ const items = [
         med finkläderna. Sittningar hålls ofta på kårhusen.
       </p>
     ),
-    image: <img src="/images/events/formal-dinner-origo.jpg" alt="Dukat bord i Origo" />,
+    image: <img loading="lazy" src="/images/events/formal-dinner-origo.webp" alt="Dukat bord i Origo" />,
   },
   {
     title: 'Festerier',
@@ -149,7 +149,7 @@ const items = [
         Party Providers och festeriet för Interaktion &amp; Design heter IndivID.
       </p>
     ),
-    image: <img src="/images/events/tyska-striden.jpg" alt="Tyska striden med IndivID" />,
+    image: <img loading="lazy" src="/images/events/tyska-striden.webp" alt="Tyska striden med IndivID" />,
   },
   {
     title: 'Ovvar',
@@ -162,7 +162,7 @@ const items = [
         dig i vad du gör med den.
       </p>
     ),
-    image: <img src="/images/student-life/cs-overalls.jpeg" alt="Dataovvar" />,
+    image: <img loading="lazy" src="/images/student-life/cs-overalls.webp" alt="Dataovvar" />,
   },
 ];
 
