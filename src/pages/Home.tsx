@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
+import type { CSSProperties } from 'react';
 import styles from './Home.module.css';
 import { Carousel } from '../components/Carousel';
 import { Reveal } from '../components/Reveal';
-import { useIntroAnimation } from '../hooks/useIntroAnimation';
 import { scrollToId } from '../hooks/useScrollToId';
 
-export function Home() {
-  useIntroAnimation();
+const TITLE = 'CS-SEKTIONEN';
 
+export function Home() {
   return (
     <>
       <title>CS-sektionen vid Umeå universitet</title>
@@ -16,7 +16,13 @@ export function Home() {
         <div className={`heading-content ${styles['heading-content']}`}>
           <section className={`heading-card ${styles['heading-card']}`}>
             <div className={`card-headers ${styles['card-headers']}`}>
-              <h1>CS-SEKTIONEN</h1>
+              <h1 aria-label={TITLE}>
+                {[...TITLE].map((letter, index) => (
+                  <span key={index} aria-hidden="true" style={{ '--letter-index': index } as CSSProperties}>
+                    {letter}
+                  </span>
+                ))}
+              </h1>
               <h2>vid Umeå Universitet</h2>
             </div>
             <div className={`card-content ${styles['card-content']}`}>
@@ -50,7 +56,7 @@ export function Home() {
 
       <main id="main">
         <Reveal className="info-card-container">
-          <img src="/images/events/party-dj-booth.webp" alt="Fest med DJ-bås och dansgolv" />
+          <img loading="lazy" src="/images/events/party-dj-booth.webp" alt="Fest med DJ-bås och dansgolv" />
           <div className="info-text">
             <h2>För ditt studentliv</h2>
             <p>
@@ -71,20 +77,20 @@ export function Home() {
               sidan &rdquo;Ny student&rdquo; har vi sammanställt saker som är bra att ha koll på när du börjar.
             </p>
           </div>
-          <img src="/images/events/pond-splash.jpg" alt="Dammplasket i campusdammen" />
+          <img loading="lazy" src="/images/events/pond-splash.webp" alt="Dammplasket i campusdammen" />
         </Reveal>
 
         <Reveal className="program-card">
           <Carousel
             slides={[
               <div className="program-image-content" key="c">
-                <img src="/images/logos/programs/computing-engineering.png" alt="Logga för Civilingenjörsprogrammet i Teknisk Datavetenskap" />
+                <img src="/images/logos/programs/computing-engineering.webp" alt="Logga för Civilingenjörsprogrammet i Teknisk Datavetenskap" />
               </div>,
               <div className="program-image-content" key="dv">
-                <img src="/images/logos/programs/computer-science.png" alt="Logga för Kandidatprogrammet i Datavetenskap" />
+                <img src="/images/logos/programs/computer-science.webp" alt="Logga för Kandidatprogrammet i Datavetenskap" />
               </div>,
               <div className="program-image-content" key="id">
-                <img src="/images/logos/programs/interaction-design.png" alt="Logga för Civilingenjörsprogrammet i Interaktion &amp; Design" />
+                <img src="/images/logos/programs/interaction-design.webp" alt="Logga för Civilingenjörsprogrammet i Interaktion &amp; Design" />
               </div>,
             ]}
           />
@@ -126,7 +132,7 @@ export function Home() {
             </div>
           </div>
           <div className={styles['ntk-image-container']}>
-            <img src="/images/logos/ntk-logo.png" alt="Logga för NTK" />
+            <img loading="lazy" src="/images/logos/ntk-logo.webp" alt="Logga för NTK" />
           </div>
         </Reveal>
 
