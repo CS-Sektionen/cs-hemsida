@@ -20,11 +20,21 @@ länk är en bra pull request.
 
 ## Arbetsgång
 
-1. Utgå från `dev` och skapa en egen branch: `fix/`, `feat/`, `chore/`, `docs/` eller
-   `infra/` följt av en kort beskrivning.
-2. Gör ändringen. Håll branchen kortlivad, en uppgift per branch.
-3. Öppna en pull request mot `dev`.
-4. Vänta på att builden blir grön och låt någon annan titta på den.
+De flesta har inte skrivrättigheter direkt i `CS-Sektionen/hemsida`, så du
+jobbar i en egen kopia (fork) av repot och skickar in ändringarna därifrån.
+Har du skrivrättigheter kan du hoppa över fork-steget och klona repot direkt.
+
+1. **Forka och klona repot**: klicka på **Fork** längst upp till höger på
+   GitHub för att skapa en egen kopia, och klona sedan din fork till din dator.
+   (Har du forkat tidigare, klicka på **Sync fork** på GitHub först så du har
+   senaste `dev`.)
+2. **Utgå från `dev` och skapa en egen branch**: `fix/`, `feat/`, `chore/`,
+   `docs/` eller `infra/` följt av en kort beskrivning.
+3. **Gör ändringen.** Håll branchen kortlivad, en uppgift per branch.
+4. **Pusha branchen till din fork** och öppna en pull request mot `dev` i
+   `CS-Sektionen/hemsida`. GitHub brukar visa en knapp för det direkt när du
+   pushat.
+5. **Vänta på att builden blir grön** och låt någon annan titta på den.
 
 Du kan inte råka publicera något på hemsidan av misstag. Det som mergas till
 `dev` hamnar bara på [dev.cssektionen.se](https://dev.cssektionen.se), där du
@@ -109,7 +119,8 @@ felmeddelandet, fixa, och pusha igen.
 ## Granskning
 
 Alla pull requests mot `main` behöver ett godkännande. Mot `dev` räcker en grön
-build.
+build. Har du öppnat en pull request från en fork mergar någon med
+skrivrättigheter in den när builden är grön.
 
 Granskningen finns för att fånga misstag tidigt, inte för att sätta betyg på
 någons kod. Frågor och förslag i en pull request är något bra.
