@@ -4,6 +4,8 @@ import { Reveal } from '../components/Reveal';
 import { useIsDesktop } from '../hooks/useIsDesktop';
 
 const GANCIO_SCRIPT_SRC = 'https://events.accum.se/gancio-events.es.js';
+const CALENDAR_EMBED_URL =
+  'https://calendar.google.com/calendar/embed?src=b8041d0e0099a5fb78c104e23fdfef4746befb9ad33b139e95a0c781dcf3350d%40group.calendar.google.com&ctz=Europe%2FStockholm';
 
 function useGancioScript() {
 
@@ -40,11 +42,11 @@ export function Calendar() {
         <Reveal className={`program-card ${styles['program-card']}`}>
           {isDesktop ? (
           <div className={`calendar-container ${styles['calendar-container']}`}>
-            <iframe title="Kalender" src="https://calendar.google.com/calendar/embed?src=b8041d0e0099a5fb78c104e23fdfef4746befb9ad33b139e95a0c781dcf3350d%40group.calendar.google.com&ctz=Europe%2FStockholm" style={{ border: '0' }} width="800" height="600"></iframe>
+            <iframe title="Kalender" src={CALENDAR_EMBED_URL} style={{ border: '0' }} width="800" height="600"></iframe>
           </div>
           ) : (
           <div className={`calendar-container ${styles['calendar-container']}`}>
-            <iframe title="Kalender" src="https://calendar.google.com/calendar/u/0/newembed?src=b8041d0e0099a5fb78c104e23fdfef4746befb9ad33b139e95a0c781dcf3350d@group.calendar.google.com&ctz=Europe/Stockholm" style={{ border: '0' }} width="400" height="600"></iframe>
+            <iframe title="Kalender" src={`${CALENDAR_EMBED_URL}&mode=AGENDA`} style={{ border: '0', maxWidth: '100%' }} width="400" height="600"></iframe>
           </div>
           )}
         </Reveal>
