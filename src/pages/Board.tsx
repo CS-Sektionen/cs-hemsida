@@ -20,7 +20,7 @@ interface Category {
 const egoDescription = (
   <>
     Som C-ego, DV-ego eller ID-ego representerar du Civilingenjörsprogrammet Teknisk Datavetenskaps, Interaktion
-    och Designs eller Kanditatprogrammet i Datavetenskaps intressen inom CS-sektionen vid NTK. Deras huvuduppgift är
+    och Designs eller Kandidatprogrammet i Datavetenskaps intressen inom CS-sektionen vid NTK. Deras huvuduppgift är
     att aktivt delta vid sektionens styrelsemöten, evenemang och övriga sammanträden och på dessa värna om
     programmets intressen genom att se till att programmet inte bortses vid beslut och att programmets åsikter
     kommer fram vid diskussioner.
@@ -40,7 +40,7 @@ const categories: Category[] = [
         description: (
           <>
             Hej, jag heter Ture och är ordförande för CS-sektionen. Jag går 3:e året på ID och har tidigare varit ID-ego i styrelsen.
-            Utöver sektionsarbete så jobbar jag ofta på Origo, eller syr fler märken på min ovve (hittils över 300 märken).            
+            Utöver sektionsarbete så jobbar jag ofta på Origo, eller syr fler märken på min ovve (hittills över 300 märken).            
             <br />
             <br />
             Som ordförande är det mitt ansvar att leda styrelsen och se till att sektionen fungerar som den ska. 
@@ -101,8 +101,8 @@ const categories: Category[] = [
         description: (
           <>
             Min uppgift är att aktivt delta i de styrelsemöten, evenemang och övriga
-            sammankomster och föra protokoll över vad som sägs, bestäms och tas upp. Protokollet ska sedan signeras och publiceras på CS-sektionens hemsida
-            , så att alla medlemmar kan ta del av det som har diskuterats och beslutats.
+            sammankomster och föra protokoll över vad som sägs, bestäms och tas upp. Protokollet ska sedan signeras och publiceras på CS-sektionens hemsida,
+            så att alla medlemmar kan ta del av det som har diskuterats och beslutats.
           </>
         ),
       },
@@ -148,7 +148,7 @@ const categories: Category[] = [
         role: 'Studiesociala utskottet',
         description: (
           <>
-            Hej, jag heter Elias och ansvarar för de studiesociala utskottet på CS-sektionen. Jag pluggar 3:e året C och har tidigare varit general för datas inspark. 
+            Hej, jag heter Elias och ansvarar för det studiesociala utskottet på CS-sektionen. Jag pluggar 3:e året C och har tidigare varit general för datas inspark. 
             I övrigt gillar jag att klättra och pyssla med datarelaterade grejer :)
             <br />
             <br />

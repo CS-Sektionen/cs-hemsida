@@ -54,7 +54,7 @@ const items = [
         Kallas även för nollning, nolle-P, inspark eller liknande. Det handlar om en eller flera veckor innan
         skolstart som fylls av olika aktiviteter med klassen för att ni ska få tillfälle att lära känna varandra.
         Det är valfritt att delta och du kan själv välja vilka event du vill gå på. Det brukar vara väldigt mycket
-        roligt som sker och det är ett ypperligt tillfälla att knyta nya kontakter, därför är det bra att vara med
+        roligt som sker och det är ett ypperligt tillfälle att knyta nya kontakter, därför är det bra att vara med
         i någon mån!
       </p>
     ),
@@ -65,7 +65,7 @@ const items = [
     text: (
       <p>
         Till en början kan det vara klurigt att hitta på campus med alla olika byggnader, loftgångar och klassrum.
-        Oroa dig inte, du kommer lära dig tillslut. Det som kan vara bra att känna till är att klassrumen i regel
+        Oroa dig inte, du kommer lära dig tillslut. Det som kan vara bra att känna till är att klassrummen i regel
         är döpta efter byggnad och våning. Ett tips är att ladda ner appen MazeMap där du enkelt kan söka på
         specifika salar.
       </p>
@@ -89,7 +89,7 @@ const items = [
     text: (
       <p>
         Kurslitteratur kan vara dyrt att köpa nytt så ett tips är att köpa i andra hand. Bland annat kan du kolla på
-        NTK&rsquo;s kurslitteraturtorg och i andra facebookgrupper. Studentapan är en hemsida för att köpa begagnat
+        NTK&rsquo;s kurslitteraturtorg och i andra facebookgrupper. Studentapan är en hemsida för att köpa begagnad
         kurslitteratur. Du kan även höra med dina äldrekursare om de har böcker att sälja, vilka som är relevanta,
         men även om de har anteckningar eller sammanfattningsdokument att dela med sig av.
       </p>
@@ -124,7 +124,7 @@ const items = [
     text: (
       <p>
         IKSU är en av Umeås största träningsanläggningar och är populärt bland studenter då det ligger precis vid
-        campus. IKSU erbjuder bland annat gym, klättring, simning och mycker mer. Som student får du rabatterat
+        campus. IKSU erbjuder bland annat gym, klättring, simning och mycket mer. Som student får du rabatterat
         medlemskap samt ytterligare rabatt om du är kårmedlem.
       </p>
     ),

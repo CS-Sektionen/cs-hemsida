@@ -41,7 +41,7 @@ const subgroups = [
     title: 'MaCS (Märken av CS)',
     description: (
       <>
-        MaCS är en undergrupp som ansvarar för att designa och märken till CS-sektionen.
+        MaCS är en undergrupp som ansvarar för att designa och ta fram märken till CS-sektionen.
         Har du en idé på ett märke som du vill att sektionen ska ha? Då är det MaCS du ska kontakta!
         De ser till att sektionen har riktigt snygga märken att sälja på märkestisdagen.
       </>
@@ -72,7 +72,7 @@ const projectLeads = [
         Jag heter Lukas! Datavetare på mitt tredje år, och jag är även vice ordförande för sektionen.
         <br />
         <br />
-        Som projektledare är min uppgift att anordna minst ett LAN per år, efter möjlighet, samt sammarbeta med
+        Som projektledare är min uppgift att anordna minst ett LAN per år, efter möjlighet, samt samarbeta med
         Styrelsen för att främja studentlivet på sektionen. Rollen innebär mycket kommunikation mellan Styrelsen,
         projektgruppen, NTK samt eventuella andra organisationer kopplade till eventet, som exempelvis sponsorer.
       </>

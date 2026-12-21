@@ -8,7 +8,7 @@ const categories = [
   {
     id: 'styrelsen',
     title: 'Styrelsen',
-    description: 'Är du osäker på vem du ska kontakta kan du alltid skicka ett DM på instagram, eller kontakta kommunikationsutskottet för vidare hänvisning. Annars hittar du kontaktuppgifter till hela styrelsen här.',
+    description: 'Är du osäker på vem du ska kontakta kan du alltid skicka ett DM på Instagram, eller kontakta kommunikationsutskottet för vidare hänvisning. Annars hittar du kontaktuppgifter till hela styrelsen här.',
     contact: [
       {
         name: 'Ture Åström Säfsten',
