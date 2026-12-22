@@ -38,7 +38,8 @@ export function SectionMeeting() {
               och frågor, och tillsammans komma fram till vad sektionen ska göra framåt. Att dyka upp och engagera
               sig på stormöten är viktigt eftersom det ger dig en chans att säga vad du tycker och påverka
               sektionens utveckling. Ju fler som är med, desto bättre blir besluten och samtidigt stärker det
-              gemenskapen och engagemanget i sektionen.
+              gemenskapen och engagemanget i sektionen. Information om tid och plats för nästa stormöte hittar du
+              i <Link to="/kalender" className="in-text-link">kalendern</Link>.
             </p>
           </div>
         </Reveal>
@@ -51,7 +52,8 @@ export function SectionMeeting() {
               faktiskt blir gjorda. Här planerar styrelsen, pratar igenom aktuella frågor och fattar beslut som
               driver sektionen framåt. För att allt ska vara öppet och tydligt finns protokoll och andra dokument
               från styrelsemötena sparade och tillgängliga för alla som vill kika. Det gör det lätt att hänga med
-              i vad som händer, även om man inte själv sitter i styrelsen.
+              i vad som händer, även om man inte själv sitter i styrelsen. Information om tid och plats för kommande
+              styrelsemöten hittar du i <Link to="/kalender" className="in-text-link">kalendern</Link>.
             </p>
           </div>
           <img loading="lazy" src="/images/events/board-meeting-autumn-2026.webp" alt="Styrelsemedlemmar under ett styrelsemöte" />
