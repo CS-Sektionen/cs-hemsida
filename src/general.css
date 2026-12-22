@@ -639,6 +639,7 @@ footer {
 }
 
 .in-text-link {
+	font-size: inherit;
 	text-decoration: underline;
 }	
 
