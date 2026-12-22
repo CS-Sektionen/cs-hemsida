@@ -83,11 +83,9 @@ export function Documents() {
             <div id="computer-screen" ref={screenRef}>
               <div id="folder-grid">
                 {folders.map((folder) => (
-                  <a href={folder.href} target="_blank" rel="noreferrer" key={folder.label}>
-                    <button className="folder-button">
-                      <img src={folder.icon} alt="" />
-                      <p>{folder.label}</p>
-                    </button>
+                  <a className="folder-button" href={folder.href} target="_blank" rel="noreferrer" key={folder.label}>
+                    <img src={folder.icon} alt="" />
+                    <p>{folder.label}</p>
                   </a>
                 ))}
               </div>
