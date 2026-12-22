@@ -15,7 +15,7 @@ export function Activities() {
               {' '}
               I sektionen anordnar vi många olika aktiviteter för våra medlemmar. Här kan du läsa mer om några av de vanligaste aktiviteterna i sektionen. 
               Vill du veta mer om våra aktiviteter eller har du ett förslag på något event du skulle vilja att vi höll i? 
-              Kontakta studiesociala utskottet eller några av våra program egos så kan vi tillsammans se till att det blir av! 
+              Kontakta studiesociala utskottet eller några av våra programegon så kan vi tillsammans se till att det blir av! 
             </p>
           </div>
         </div>
@@ -45,7 +45,7 @@ export function Activities() {
               <p>
                 Vad vore studentlivet utan en overall? Efter mottagningen kan alla nya studenter skaffa en egen overall som de kan använda under sin tid på universitetet.
                 Men innan den kan användas måste den invigas! Under ovveinvigningen får alla nya studenter lära sig hur man använder sin overall på rätt sätt, och se till så
-                att den inte är för ren innan anvädning...
+                att den inte är för ren innan användning...
               </p>
             </div>
           </Reveal>

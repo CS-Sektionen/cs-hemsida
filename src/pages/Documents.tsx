@@ -58,7 +58,7 @@ export function Documents() {
             {isDesktop ? (
             <p>
               När dagarna är långa och det inte finns mycket annat att göra går det alltid att fördriva tiden i CS
-              egna dator. Lite gammal må den vara men innehållar mycket arkiverat material från sektionen. Du kan
+              egna dator. Lite gammal må den vara men innehåller mycket arkiverat material från sektionen. Du kan
               hitta allt från mötesprotokoll, stadgar, reglemente, och andra trevligheter. Söker du ett dokument
               som ej finns att hitta på denna sida så kan du kontakta någon i styrelsen. På grund av lågt minne på
               denna relik skickas du vidare till CS drive då du går in i någon av mapparna.
@@ -83,11 +83,9 @@ export function Documents() {
             <div id="computer-screen" ref={screenRef}>
               <div id="folder-grid">
                 {folders.map((folder) => (
-                  <a href={folder.href} target="_blank" rel="noreferrer" key={folder.label}>
-                    <button className="folder-button">
-                      <img src={folder.icon} alt="" />
-                      <p>{folder.label}</p>
-                    </button>
+                  <a className="folder-button" href={folder.href} target="_blank" rel="noreferrer" key={folder.label}>
+                    <img src={folder.icon} alt="" />
+                    <p>{folder.label}</p>
                   </a>
                 ))}
               </div>

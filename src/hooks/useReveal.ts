@@ -16,7 +16,7 @@ export function useReveal<T extends HTMLElement>() {
           }
         });
       },
-      { threshold: 0, rootMargin: '0px 0px -20% 0px' }
+      { threshold: 0, rootMargin: '0px 0px -5% 0px' }
     );
 
     observer.observe(el);

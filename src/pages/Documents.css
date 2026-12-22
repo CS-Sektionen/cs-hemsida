@@ -75,6 +75,7 @@
 	align-items: center;
 	justify-content: center;
 	flex-direction: column;
+	text-align: center;
 	height: 80px;
 	width: 80px;
 	cursor: url('/images/retro/xp-icons/cursor-hand.png'), auto;

@@ -142,7 +142,7 @@ export function Home() {
             <p>
               Beroende på vad ditt ärende gäller så finns det olika sätt att ta kontakt med oss. Kontaktuppgifter
               till samtliga styrelsemedlemmar hittar du <Link to="/kontakt" className="in-text-link">här</Link>. Är du osäker på vem du ska kontakta kan du alltid
-              skicka ett DM på instagram, alternativ kontakta kommunikationsutskottet för vidare hänvisning.
+              skicka ett DM på Instagram, alternativt kontakta kommunikationsutskottet för vidare hänvisning.
             </p>
           </div>
           <div className={styles['contact-info-cards']}>

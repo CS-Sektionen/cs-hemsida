@@ -20,7 +20,6 @@ Lägg bara till ett nytt om det sparar mycket arbete, och skriv upp det här.
 
 - `react`, `react-dom`: hela sidan är byggd i React
 - `react-router-dom`: sidnavigering utan att ladda om sidan
-- `animejs`: introanimationen på startsidan
 - `vite`, `@vitejs/plugin-react`: dev-server och build
 - `typescript`: typkontroll
 - `oxlint`: lint, körs på varje pull request
